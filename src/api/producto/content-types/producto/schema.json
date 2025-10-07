@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "productos",
+  "info": {
+    "singularName": "producto",
+    "pluralName": "productos",
+    "displayName": "producto"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "precio": {
+      "type": "decimal"
+    },
+    "categoria": {
+      "type": "string"
+    },
+    "stock": {
+      "type": "integer"
+    },
+    "created": {
+      "type": "datetime"
+    },
+    "updated": {
+      "type": "datetime"
+    },
+    "ventas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::venta.venta",
+      "mappedBy": "producto"
+    },
+    "inventario": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::inventario.inventario",
+      "mappedBy": "producto"
+    }
+  }
+}
