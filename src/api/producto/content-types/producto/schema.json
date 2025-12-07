@@ -29,6 +29,16 @@
     "updated": {
       "type": "datetime"
     },
+    "imagen": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
     "ventas": {
       "type": "relation",
       "relation": "oneToMany",
